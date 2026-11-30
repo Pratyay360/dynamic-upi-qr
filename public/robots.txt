@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dynamic-upi-qr.netlify.app/sitemap-index.xml

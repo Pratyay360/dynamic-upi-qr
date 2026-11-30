@@ -1,10 +1,9 @@
 ---
-
 title: "UPI QR Format"
 description: "How Dynamic UPI formats QR codes and deep links for payment apps."
-sidebar: { order: 3 }
+sidebar:
+  order: 3
 ---
-
 # UPI QR Format
 
 This page explains the structure behind the generated QR code and intent link.

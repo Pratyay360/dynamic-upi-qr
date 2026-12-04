@@ -21,7 +21,7 @@ export default function ReactUPIQRCode() {
       try {
         const url = 'https://cdn.jsdelivr.net/npm/upiqrcode@1.5.5/upiqrcode.js';
         const mod = await import(url);
-        await mod.default(); 
+        await mod.default();
         upiqrcodeRef.current = mod;
       } catch (err) {
         setError('Failed to initialize UPI QR engine.');
@@ -64,13 +64,13 @@ export default function ReactUPIQRCode() {
 }`;
 ---
 
-<Layout 
+<Layout
   title="React UPI QR Code Example | upiqrcode"
   description="Build a dynamic UPI QR code generator in React with upiqrcode loaded from a CDN. Includes copyable React example code and an interactive demo."
 >
   <div class="min-h-screen bg-white dark:bg-stone-950 text-stone-800 dark:text-stone-200 flex flex-col">
     <Navigation />
-    
+
     <main class="grow max-w-7xl w-full mx-auto px-6 sm:px-8 py-12">
       <div class="mb-10 text-center md:text-left">
         <h1 class="text-3xl font-extrabold tracking-tight mb-2 text-stone-900 dark:text-stone-50">
@@ -100,7 +100,5 @@ export default function ReactUPIQRCode() {
         </div>
       </div>
     </main>
-    
- 
   </div>
 </Layout>

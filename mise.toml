@@ -4,17 +4,21 @@ biome = "latest"
 bun = "latest"
 imagemagick = "latest"
 node = "24"
+"npm:pagefind" = "latest"
 "npm:parcel" = "latest"
+nub = "latest"
 vp = "latest"
 
 [tasks]
 build = "bun install && bun run build"
 lint = "biome check"
 preview = "bun run preview"
+search = "bun run search"
+parcel = "bun run parcel"
+
 
 [tasks.deploy]
 run = ["mise trust", "mise install", "mise run build"]
 
 [tasks.dev]
 run = "bun run dev"
-

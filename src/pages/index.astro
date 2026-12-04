@@ -2,11 +2,39 @@
 import Navigation from "../components/Navigation.astro";
 import ReactUPIQRCode from "../components/ReactUPIQRCode";
 import Layout from "../layouts/Layout.astro";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      name: "Dynamic UPI",
+      url: "https://dynamic-upi-qr.netlify.app/",
+      description:
+        "Generate dynamic UPI payment QR codes in your browser with a privacy-first Rust-to-WASM library.",
+    },
+    {
+      "@type": "SoftwareApplication",
+      name: "upiqrcode",
+      applicationCategory: "DeveloperApplication",
+      operatingSystem: "Web, Node.js",
+      description:
+        "A Rust-to-WebAssembly library for generating UPI payment QR codes and intent links.",
+      url: "https://github.com/Pratyay360/upiqrcode",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
+      },
+    },
+  ],
+};
 ---
 
 <Layout
-  title="Dynamic UPI QR "
-  description=""
+  title="Dynamic UPI QR Code Generator | upiqrcode Demo"
+  description="Generate dynamic UPI payment QR codes in your browser. Privacy-first, Rust-to-WASM upiqrcode demos for React, Vue, Svelte, and plain HTML."
+  structuredData={structuredData}
 >
   <div class="min-h-screen bg-white dark:bg-stone-950 text-stone-800 dark:text-stone-200 flex flex-col selection:bg-stone-200 dark:selection:bg-stone-800">
     <Navigation />
@@ -131,10 +159,3 @@ import Layout from "../layouts/Layout.astro";
     </footer>
   </div>
 </Layout>
-
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MDFBXSBD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>

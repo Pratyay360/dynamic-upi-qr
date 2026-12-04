@@ -45,10 +45,10 @@ const htmlSnippet = `<!DOCTYPE html>
 ---
 
 <Layout
-  title="Plain HTML Integration - UPI QR Code Demos"
-  description="Learn how to generate dynamic UPI QR codes in plain HTML and vanilla JavaScript using upiqrcode.js via CDN loading."
+  title="Plain HTML UPI QR Code Example | upiqrcode"
+  description="Build a dynamic UPI QR code generator in plain HTML and vanilla JavaScript with upiqrcode loaded from a CDN. Includes copyable example code and an interactive demo."
 >
-  <div class="min-h-screen bg-white dark:bg-stone-950 text-stone-850 dark:text-stone-200 flex flex-col">
+  <div class="min-h-screen bg-white dark:bg-stone-950 text-stone-800 dark:text-stone-200 flex flex-col">
     <Navigation />
 
     <main class="grow max-w-7xl w-full mx-auto px-6 sm:px-8 py-12">
@@ -63,7 +63,7 @@ const htmlSnippet = `<!DOCTYPE html>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
         <!-- Interactive Demo -->
-        <div class="w-full max-w-xl mx-auto p-8 rounded-2xl bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-stone-850 dark:text-stone-100 shadow-sm transition-all duration-300">
+        <div class="w-full max-w-xl mx-auto p-8 rounded-2xl bg-stone-50 dark:bg-stone-900 border border-stone-200 dark:border-stone-800 text-stone-800 dark:text-stone-100 shadow-sm transition-all duration-300">
           <div class="flex items-center gap-3 mb-6">
             <h3 class="text-md font-bold tracking-tight text-stone-900 dark:text-stone-100 uppercase font-sans">Plain HTML Demo</h3>
           </div>
@@ -78,7 +78,7 @@ const htmlSnippet = `<!DOCTYPE html>
                 id="html-vpa"
                 required
                 placeholder="e.g. success@upi"
-                class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-955 border border-stone-300 dark:border-stone-800 text-stone-955 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
+                class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-800 text-stone-950 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
               />
             </div>
 
@@ -91,7 +91,7 @@ const htmlSnippet = `<!DOCTYPE html>
                 id="html-name"
                 required
                 placeholder="e.g. John Doe"
-                class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-955 border border-stone-300 dark:border-stone-800 text-stone-955 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
+                class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-800 text-stone-950 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
               />
             </div>
 
@@ -105,7 +105,7 @@ const htmlSnippet = `<!DOCTYPE html>
                   step="0.01"
                   id="html-amount"
                   placeholder="e.g. 150.00"
-                  class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-955 border border-stone-300 dark:border-stone-800 text-stone-955 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
+                  class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-800 text-stone-950 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
                 />
               </div>
 
@@ -117,18 +117,18 @@ const htmlSnippet = `<!DOCTYPE html>
                   type="text"
                   id="html-note"
                   placeholder="e.g. Payment"
-                  class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-955 border border-stone-300 dark:border-stone-800 text-stone-955 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
+                  class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-800 text-stone-950 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
                 />
               </div>
             </div>
 
-            <div id="html-error" class="hidden p-4 rounded-lg bg-amber-50 dark:bg-stone-955 border border-amber-200 dark:border-stone-800/80 text-amber-900 dark:text-stone-300 text-xs">
+            <div id="html-error" class="hidden p-4 rounded-lg bg-amber-50 dark:bg-stone-950 border border-amber-200 dark:border-stone-800/80 text-amber-900 dark:text-stone-300 text-xs">
             </div>
 
             <button
               type="submit"
               id="html-submit"
-              class="w-full py-3.5 rounded-lg bg-stone-900 hover:bg-stone-800 dark:bg-stone-100 dark:hover:bg-stone-200 text-white dark:text-stone-955 font-bold tracking-wide active:scale-[0.99] transition-all text-sm"
+              class="w-full py-3.5 rounded-lg bg-stone-900 hover:bg-stone-800 dark:bg-stone-100 dark:hover:bg-stone-200 text-white dark:text-stone-950 font-bold tracking-wide active:scale-[0.99] transition-all text-sm"
             >
               Generate UPI QR Code
             </button>
@@ -139,7 +139,7 @@ const htmlSnippet = `<!DOCTYPE html>
             </div>
 
             <div class="w-full space-y-3">
-              <div class="flex items-center gap-2 p-3 bg-stone-100 dark:bg-stone-955 border border-stone-200 dark:border-stone-800 rounded-lg">
+              <div class="flex items-center gap-2 p-3 bg-stone-100 dark:bg-stone-950 border border-stone-200 dark:border-stone-800 rounded-lg">
                 <span id="html-intent-text" class="text-xs font-mono text-stone-600 dark:text-stone-400 truncate flex-1 block select-all">
                 </span>
                 <button
@@ -160,7 +160,7 @@ const htmlSnippet = `<!DOCTYPE html>
                 <a
                   id="html-open-btn"
                   href="#"
-                  class="py-3 px-4 rounded-lg bg-stone-900 hover:bg-stone-800 dark:bg-stone-100 dark:hover:bg-stone-200 text-xs font-semibold text-white dark:text-stone-955 text-center active:scale-[0.98] transition-all"
+                  class="py-3 px-4 rounded-lg bg-stone-900 hover:bg-stone-800 dark:bg-stone-100 dark:hover:bg-stone-200 text-xs font-semibold text-white dark:text-stone-950 text-center active:scale-[0.98] transition-all"
                 >
                   Open in App
                 </a>
@@ -173,11 +173,11 @@ const htmlSnippet = `<!DOCTYPE html>
         <div class="space-y-4">
           <h2 class="text-xs font-bold uppercase tracking-wider text-stone-400 dark:text-stone-500">HTML Code Implementation</h2>
           <div class="rounded-xl border border-stone-200 dark:border-stone-800 bg-stone-50 dark:bg-stone-900 overflow-hidden shadow-sm">
-            <div class="flex items-center justify-between px-4 py-3 bg-stone-100 dark:bg-stone-955 border-b border-stone-200 dark:border-stone-800 text-[11px] text-stone-600 dark:text-stone-400 font-mono">
+            <div class="flex items-center justify-between px-4 py-3 bg-stone-100 dark:bg-stone-950 border-b border-stone-200 dark:border-stone-800 text-[11px] text-stone-600 dark:text-stone-400 font-mono">
               <span>index.html</span>
-              <span class="text-stone-850 dark:text-stone-200 font-bold uppercase">HTML &amp; JS</span>
+              <span class="text-stone-800 dark:text-stone-200 font-bold uppercase">HTML &amp; JS</span>
             </div>
-            <pre class="p-6 overflow-x-auto text-[11px] font-mono text-stone-700 dark:text-stone-300 leading-relaxed bg-stone-955"><code>{htmlSnippet}</code></pre>
+            <pre class="p-6 overflow-x-auto text-[11px] font-mono text-stone-700 dark:text-stone-300 leading-relaxed bg-stone-950"><code>{htmlSnippet}</code></pre>
           </div>
         </div>
       </div>
@@ -297,12 +297,6 @@ const htmlSnippet = `<!DOCTYPE html>
       }
     });
   });
-</script>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MDFBXSBD"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 </script>
 <style>
   :global(.html-qr-svg-wrapper svg) {

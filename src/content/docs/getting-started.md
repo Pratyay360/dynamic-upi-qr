@@ -1,10 +1,9 @@
 ---
-
 title: "Getting Started"
 description: "Learn how to use Dynamic UPI to generate instant payment QR codes."
-sidebar: { order: 1 }
+sidebar:
+  order: 1
 ---
-
 # Getting Started
 
 Welcome to **Dynamic UPI** — an open-source tool for generating instant, shareable UPI payment QR codes directly in your browser.

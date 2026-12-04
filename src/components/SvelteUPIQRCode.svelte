@@ -122,7 +122,7 @@ function downloadSvg() {
         required
         bind:value={vpa}
         placeholder="e.g. success@upi"
-        class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-955 border border-stone-300 dark:border-stone-800 text-stone-955 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
+        class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-800 text-stone-950 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
       />
     </div>
 
@@ -136,7 +136,7 @@ function downloadSvg() {
         required
         bind:value={name}
         placeholder="e.g. John Doe"
-        class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-955 border border-stone-300 dark:border-stone-800 text-stone-955 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
+        class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-800 text-stone-950 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
       />
     </div>
 
@@ -151,7 +151,7 @@ function downloadSvg() {
           step="0.01"
           bind:value={amount}
           placeholder="e.g. 150.00"
-          class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-955 border border-stone-300 dark:border-stone-800 text-stone-955 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
+          class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-800 text-stone-950 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
         />
       </div>
 
@@ -164,13 +164,13 @@ function downloadSvg() {
           type="text"
           bind:value={note}
           placeholder="e.g. Payment"
-          class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-955 border border-stone-300 dark:border-stone-800 text-stone-955 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
+          class="w-full px-4 py-3 rounded-lg bg-white dark:bg-stone-950 border border-stone-300 dark:border-stone-800 text-stone-950 dark:text-stone-100 placeholder-stone-400 dark:placeholder-stone-600 focus:outline-none focus:ring-2 focus:ring-stone-500/10 focus:border-stone-500 dark:focus:border-stone-700 transition-all font-sans text-sm"
         />
       </div>
     </div>
 
     {#if error}
-      <div class="p-4 rounded-lg bg-amber-50 dark:bg-stone-955 border border-amber-200 dark:border-stone-800/80 text-amber-900 dark:text-stone-300 text-xs">
+      <div class="p-4 rounded-lg bg-amber-50 dark:bg-stone-950 border border-amber-200 dark:border-stone-800/80 text-amber-900 dark:text-stone-300 text-xs">
         {error}
       </div>
     {/if}
@@ -178,7 +178,7 @@ function downloadSvg() {
     <button
       type="submit"
       disabled={loading || !libLoaded}
-      class="w-full py-3.5 rounded-lg bg-stone-900 hover:bg-stone-800 dark:bg-stone-100 dark:hover:bg-stone-200 text-white dark:text-stone-955 font-bold tracking-wide active:scale-[0.99] disabled:opacity-50 disabled:pointer-events-none transition-all text-sm"
+      class="w-full py-3.5 rounded-lg bg-stone-900 hover:bg-stone-800 dark:bg-stone-100 dark:hover:bg-stone-200 text-white dark:text-stone-950 font-bold tracking-wide active:scale-[0.99] disabled:opacity-50 disabled:pointer-events-none transition-all text-sm"
     >
       {loading ? 'Initializing WASM...' : 'Generate QR Code'}
     </button>
@@ -191,7 +191,7 @@ function downloadSvg() {
       </div>
 
       <div class="w-full space-y-3">
-        <div class="flex items-center gap-2 p-3 bg-stone-100 dark:bg-stone-955 border border-stone-200 dark:border-stone-800 rounded-lg">
+        <div class="flex items-center gap-2 p-3 bg-stone-100 dark:bg-stone-950 border border-stone-200 dark:border-stone-800 rounded-lg">
           <span class="text-xs font-mono text-stone-600 dark:text-stone-400 truncate flex-1 block select-all">
             {result.intent}
           </span>
@@ -212,7 +212,7 @@ function downloadSvg() {
           </button>
           <a
             href={result.intent}
-            class="py-3 px-4 rounded-lg bg-stone-900 hover:bg-stone-800 dark:bg-stone-100 dark:hover:bg-stone-200 text-xs font-semibold text-white dark:text-stone-955 text-center active:scale-[0.98] transition-all"
+            class="py-3 px-4 rounded-lg bg-stone-900 hover:bg-stone-800 dark:bg-stone-100 dark:hover:bg-stone-200 text-xs font-semibold text-white dark:text-stone-950 text-center active:scale-[0.98] transition-all"
           >
             Open in App
           </a>

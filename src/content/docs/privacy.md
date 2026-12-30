@@ -1,10 +1,13 @@
 ---
-title: "Privacy"
-description: "Understand what data is collected and how it is handled."
+title: Privacy
+description: Understand what data is collected and how it is handled.
 sidebar:
   order: 4
+slug: privacy
+image: >-
+  https://raw.githack.com/Pratyay360/dynamic-upi-qr/main/static/images/image-67053a.webp
+date: '2024-12-30T21:28:06.434Z'
 ---
-
 # Privacy
 
 This is just a QR code generator — everything runs completely on the client side.
@@ -18,3 +21,9 @@ No data is sent to any server. No analytics, no tracking, no cookies. The `upiqr
 ## Reference
 
 This documentation also serves as a reference for the [upiqrcode](https://npmx.dev/package/upiqrcode) npm package.
+
+![upiqrcode](https://raw.githack.com/Pratyay360/dynamic-upi-qr/main/static/images/image-67053a.webp)
+
+
+
+&nbsp;
